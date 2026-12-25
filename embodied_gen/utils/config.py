@@ -62,7 +62,7 @@ class Pano2MeshSRConfig:
 
 @dataclass
 class GsplatTrainConfig:
-    # Path to the .pt files. If provide, it will skip training and run evaluation only.
+    # Path to the .pt files. If provided, it will skip training and run evaluation only.
     ckpt: Optional[List[str]] = None
     # Render trajectory path
     render_traj_path: str = "interp"
