@@ -189,7 +189,7 @@ def entrypoint(**kwargs):
     os.makedirs(cfg.output_dir, exist_ok=True)
     video_path = f"{cfg.output_dir}/Iscene.mp4"
     imageio.mimsave(video_path, video_frames, fps=30)
-    logger.info(f"Interative 3D Scene Visualization saved in {video_path}")
+    logger.info(f"Interactive 3D Scene Visualization saved in {video_path}")
 
 
 if __name__ == "__main__":
